@@ -1,0 +1,2 @@
+# About RCE (RaylibComponentEngine)
+RCE is a gamemaking framework built on top of [raylib](https://www.raylib.com/). However, you don't need any raylib knowledge to be able to use RCE, since the API only uses some raylib classes/functions like `Color` and `Vector2`. This framework aims to replicate [Unity](https://unity.com/)'s API, but the parts I didn't like I remade the idea.
