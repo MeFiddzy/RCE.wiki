@@ -1,3 +1,15 @@
 # Classes
-`Object` - the basic game object class containing a position, a texture, rotation, scale, tint, layer z order, components(`IObjectComponent` interface) and delta versions of position, rotation and scale. <br>
-`IScene` - a scene interface with on tick and on load virtual methods
+## `Object`
+### Source Code:
+[Source](https://github.com/MeFiddzy/RCE/blob/main/include/rce/object.cpp)
+[Declaration](https://github.com/MeFiddzy/RCE/blob/main/include/rce/object.h)
+### Members: <br>
+- position (`m_position`, `Vector2`)
+- rotation (`m_rotation`, `float`)
+- scale (`m_scale`, `float`)
+- color (`m_color`, `Color`)
+- z order(`m_zOrder`, `uint32_t`)
+- last frame position (`m_lastPosition`, `Vector2`)
+- last frame rotation (`m_lastRotation`, `float`)
+- last frame scale (`m_lastScale`, `float`)
+- components (`m_componnts` `std::vector<std::shared_ptr<rce::IObjectComponent>>`)
