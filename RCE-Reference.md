@@ -1,8 +1,8 @@
 # Classes
 ## `Object`
 ### Source Code:
-[Source](https://github.com/MeFiddzy/RCE/blob/main/include/rce/object.cpp)
-[Declaration](https://github.com/MeFiddzy/RCE/blob/main/include/rce/object.h)
+1. [Source](https://github.com/MeFiddzy/RCE/blob/main/include/rce/object.cpp)
+2. [Declaration](https://github.com/MeFiddzy/RCE/blob/main/include/rce/object.h)
 ### Members: <br>
 - position (`m_position`, `Vector2`)
 - rotation (`m_rotation`, `float`)
